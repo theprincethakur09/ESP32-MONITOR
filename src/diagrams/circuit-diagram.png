@@ -1,0 +1,12 @@
+| Device | ESP32-C3 |
+|---|---|
+| SHT30 SDA | GPIO4 |
+| SHT30 SCL | GPIO5 |
+| SGP40 SDA | GPIO4 |
+| SGP40 SCL | GPIO5 |
+| LCD SDA | GPIO4 |
+| LCD SCL | GPIO5 |
+| S8 TX | GPIO6 |
+| S8 RX | GPIO7 |
+| Status LED | GPIO3 |
+| Setup button | GPIO10 → 3.3V | PULL DOWN RESISTOR 10K OHM TO GND
